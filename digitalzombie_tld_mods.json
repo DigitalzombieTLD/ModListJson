@@ -512,14 +512,14 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.8.0",
+			"version": "1.9.0",
 			"name": "CozyCushions",
 			"displayName": "",
 			"author": "",
 			"previousAuthors": "",
 			"released": "2023-10-12",
-			"updated": "2026-01-03",
-			"downloadURL": "https://github.com/DigitalzombieTLD/CozyCushions/releases/download/v1.8.0/CozyCushions_1.8.0.zip",
+			"updated": "2026-12-09",
+			"downloadURL": "https://github.com/DigitalzombieTLD/CozyCushions/releases/download/v1.9.0/CozyCushions.dll",
 			"modURL": "https://github.com/DigitalzombieTLD/CozyCushions",
 			"description": "14 craftable pillows; sit on other objects like chairs, benches, toilets; optional buffs",
 			"tags": "",
@@ -541,18 +541,18 @@
 			"status": {
 				"working": true,
 				"beta": false,
-				"patchnotes": "TLD 2.25 fix",
+				"patchnotes": "Stuff",
 				"notes": "",
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2.0"
 			},
 			"updater": {
 				"enable": true,
 				"downloads": [
-					"https://github.com/DigitalzombieTLD/CozyCushions/releases/download/v1.8.0/CozyCushions_1.8.0.zip"
+					"https://github.com/DigitalzombieTLD/CozyCushions/releases/download/v1.9.0/CozyCushions.dll"
 				]
 			},
 			"aliases": []
