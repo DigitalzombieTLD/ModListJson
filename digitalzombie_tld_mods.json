@@ -559,14 +559,14 @@
 		},
 		{
 			"type": "library",
-			"version": "2.2.5",
+			"version": "2.2.6",
 			"name": "ModSettings",
 			"displayName": "",
 			"author": "Digitalzombie",
 			"previousAuthors": "zeobviouslyfakeacc",
 			"released": "2023-06-22",
-			"updated": "2026-04-02",
-			"downloadURL": "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.5/ModSettings.dll",
+			"updated": "2026-12-09",
+			"downloadURL": "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.6/ModSettings.dll",
 			"modURL": "https://github.com/DigitalzombieTLD/ModSettings/",
 			"description": "Lets other mods display their settings in-game. This mod doesn't do anything on its own and should only be used as a dependency for other mods.\n\nThanks zeobviouslyfakeacc, for all your work!",
 			"tags": "settings, utility, dependency",
@@ -588,13 +588,13 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.52",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2.0"
 			},
 			"updater": {
 				"enable": true,
 				"downloads": [
-					"https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.5/ModSettings.dll"
+					"https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.6/ModSettings.dll"
 				]
 			},
 			"aliases": []
